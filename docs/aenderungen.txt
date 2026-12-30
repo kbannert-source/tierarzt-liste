@@ -1,10 +1,36 @@
-Stand 2026-12-30: 6764 Praxen
+Stand 2026-12-30: 6768 Praxen
 
-NEU (0)
+NEU (8)
+04229 Tierärztliche Praxis für Pferde
+23715 Tierarztpraxis MedicalVet.Life
+49186 Tierarztpraxis Belihart-neufeld - Bad Iburg
+57250 Tierarztpraxis Silke Herling
+66497 Tierarztpraxis Dr. Elisabeth Venzl
+69436 Dr. med. vet. Daniela Schroeder Tierärztin
+91443 Tierarzt Dr. Gerhard Heim
+99427 Tierarztpraxis Drs. Runge And Hille
 
+WEG (4)
+12621 Dr. med. vet. Cornelia Seithe vet
+14467 Dr. med. vet. Antje Rahn
+61209 Tierarztpraxis Linda Geske
+88079 Dr. med. vet. Heike Meßmer-verbancic
 
-WEG (0)
-
-
-GEÄNDERT (0)
-
+GEÄNDERT (17)
+01665 Tierarztpraxis Beger
+04105 Kleintierpraxis Zimmermann-Kuhn
+23617 Kleintierpraxis Stockelsdorf
+23898 Tierarztpraxis Hude Valerie Rother
+24986 Tierarztpraxis Mittelangeln
+28307 Dr. Christine Menges Tierärztin
+41334 Kleintierpraxis Hennen
+44869 Dr. med. vet. Stefan Schultheis
+49809 Tierarzt Dr. Karl-Heinz Wessling
+58452 Tierarztpraxis Judith Schönenstein
+65510 Pferdeklinik Heftrich
+79777 Dr. med. vet. Lioba Hoggenmüller
+83080 Kleintierarztpraxis Vopelius
+85391 Dr. med. vet. Henning von Lützow Tierarzt
+88225 Kleintierpraxis in Baienfurt
+93182 Kleintierpraxis Dr. Judith Spitzer - mobile Tierärztin
+99444 Tierarztpraxis Felton

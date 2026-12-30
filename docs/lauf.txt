@@ -3,11 +3,11 @@ Auszug: 4685 MB
 OpenStreetMap: 5446 Stand 2026-12-28
 Overture: release/2026-12-16.0/
 Overture: 17090
-Homepages: 8173 {'L': 7347, 'D': 482, 'H': 344}
+Homepages: 8173 {'L': 7368, 'D': 482, 'H': 323}
    4974 + zwei Quellen
    3401 kein Tierarzt
-   1624 + offen mit Homepage
-   1485 nicht bestaetigt
+   1628 + offen mit Homepage
+   1481 nicht bestaetigt
    773 geschlossen
    349 ohne Nummer und Homepage
    249 Homepage gibt es nicht mehr
@@ -16,5 +16,5 @@ Homepages: 8173 {'L': 7347, 'D': 482, 'H': 344}
    24 Nummer gibt es so nicht
    3 doppelt
    0 auf Wunsch entfernt
-6764 Praxen, mit Nummer 6711 mit Homepage 6202 mit Zeiten 2378 Nummer ohne Vorwahl-Trennung 2
-Fertig: 6764 Praxen, 0 neu, 0 weg, 0 geaendert, 658 KB
+6768 Praxen, mit Nummer 6715 mit Homepage 6206 mit Zeiten 2378 Nummer ohne Vorwahl-Trennung 2
+Fertig: 6768 Praxen, 8 neu, 4 weg, 17 geaendert, 658 KB
