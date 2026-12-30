@@ -1,0 +1,29 @@
+name: Liste erneuern
+on:
+  schedule:
+    - cron: '23 2 * * 1'   # jeden Montag frueh
+  push:
+    branches: [main]
+    paths: ['*.py', 'plz.json', '.github/workflows/liste.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: liste
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - name: Liste holen und pruefen
+        env:
+          KENNUNG: "tierarzt-liste/1.0 (+https://github.com/${{ github.repository }})"
+        run: |
+          mkdir -p docs && touch docs/.nojekyll
+          pip install --quiet duckdb phonenumbers
+          E=0; python3 holen.py > docs/lauf.txt 2>&1 || E=$?
+          cat docs/lauf.txt
+          git config user.name "Liste"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs && git commit -m "Stand $(date -u +%d.%m.%Y)" && git push
+          exit $E
