@@ -1,5 +1,5 @@
 # Endgueltige Tierarzt-Liste: nur, was sich belegen laesst (Kurt: "nur aktuelle die es auch wirklich gibt")
-import json,collections,re,sys
+import json,collections,re,sys,os
 import praxen as X
 from waehlen import *
 import phonenumbers as PN
@@ -53,6 +53,11 @@ def baue(ERG,laut=1):
         if y and X.km(x['a'],x['l'],y['a'],y['l'])<6:C['doppelt']+=1;continue
         B[k if not y else k+str(len(B))]=x
     Z=sorted(B.values(),key=lambda x:(x['p'],x['n']))
+    # sperre.txt: Praxen, die nicht in der Liste stehen wollen (eine Nummer oder Internetadresse je Zeile)
+    f=os.path.join(os.path.dirname(os.path.abspath(__file__)),'sperre.txt')
+    if os.path.exists(f):
+        W={re.sub(r'[^\d]','',z) or z.strip().lower() if not re.search('[a-z]',z,re.I) else dom(z)[0] or z.strip().lower() for z in open(f,encoding='utf-8') if z.strip() and z[0]!='#'};n=len(Z)
+        Z=[x for x in Z if not(x['t'].replace(' ','') in W or x['w'] and dom(x['w'])[0] in W)];C['auf Wunsch entfernt']=n-len(Z)
     if laut:
         for k,v in C.most_common():print('  ',v,k)
         print(len(Z),'Praxen, mit Nummer',sum(bool(x['t']) for x in Z),'mit Homepage',sum(bool(x['w']) for x in Z),'mit Zeiten',sum(bool(x['z']) for x in Z),'Nummer ohne Vorwahl-Trennung',sum(bool(x['t']) and ' ' not in x['t'] for x in Z))

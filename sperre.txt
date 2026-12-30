@@ -1,0 +1,2 @@
+# Praxen, die nicht in der Liste stehen wollen.
+# Je Zeile eine Telefonnummer oder eine Internetadresse. Beim naechsten Lauf sind sie weg.
