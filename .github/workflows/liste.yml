@@ -27,3 +27,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs && git commit -m "Stand $(date -u +%d.%m.%Y)" && git push
           exit $E
+      # Zum Herunterladen: als Veroeffentlichung (Release), dafuer ist sie bei GitHub gedacht
+      - name: Veroeffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view liste > /dev/null 2>&1 || gh release create liste --title "Tierarzt-Liste Deutschland" --notes "Jede Woche neu. Quellen: OpenStreetMap-Mitwirkende (ODbL 1.0), Overture Maps Foundation (CDLA Permissive 2.0), GeoNames (CC BY 4.0). Diese Liste steht unter der ODbL 1.0."
+          gh release upload liste docs/praxen.txt docs/tierheime.txt docs/aenderungen.txt docs/stand.json --clobber
