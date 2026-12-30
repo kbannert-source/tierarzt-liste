@@ -1,0 +1,6 @@
+  nochmal OpenStreetMap <HTTPError 403: 'Forbidden'>
+  nochmal OpenStreetMap <HTTPError 403: 'Forbidden'>
+  nochmal OpenStreetMap <HTTPError 403: 'Forbidden'>
+  nochmal OpenStreetMap <HTTPError 403: 'Forbidden'>
+  nochmal OpenStreetMap <HTTPError 403: 'Forbidden'>
+OpenStreetMap geht nicht. Die alte Liste bleibt.
