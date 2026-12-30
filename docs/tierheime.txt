@@ -1,0 +1,385 @@
+# Tierheime in Deutschland mit Vermittlung, Stand 28.12.2026, aus OpenStreetMap, ODbL 1.0
+# Name	Strasse	PLZ	Ort	Telefon	Internetseite	Breite	Laenge
+Tierheim Dresden	Zum Tierheim 10	01157	Dresden	0351 4520352	http://www.dresden.de/tierheim	51.077	13.659
+Tierheim "Elbaue" Riese	Volksgut Riesa-Göhlis 1	01589	Riesa	03525 632826	www.tierheim-riesa.de	51.302	13.339
+Tierschutzcentrum aktion tier - meissen	Dieraer Weg 85	01662	Meißen	03521 730167	http://www.tierschutzcentrum-meissen.org/	51.185	13.477
+Tierheim Gröbern	Radeburger Str. 61	01689	Niederau	03521 711214	www.tierheim-groebern.de/	51.194	13.547
+Tierheim Freital	Kohlenstraße 42	01705	Freital	0351 6413222	www.tierheim-freital.de/	50.996	13.666
+Tierheim Reichstädt	Am Hofbusch 3A	01744	Dippoldiswalde	03504 611185	tierheim-dippoldiswalde.de/	50.893	13.63
+Tierheim Prina "Zum Streuner"	Krietzschwitz 26	01796	Pirna	03501 783292	www.tierheim-pirna.de	50.929	13.971
+Tierheim Bautzen-Bloaschütz	Bloaschütz 32a	02625	Bautzen	035937 80290		51.193	14.337
+Tierheim Bischdorf	Bernstädter Straße 1	02708	Rosenbach	03585 8789408	www.tierschutzverein-loebau-zittau.de/	51.099	14.718
+Tierheim Horka	Kirchsteg 15	02923	Horka	035892 5419	www.tierheim-horka.de	51.303	14.899
+Tierheim Cottbus	Am Großen Spreewehr 1a	03042	Cottbus	0355 7296412	www.tierheim-cottbus.de/	51.773	14.359
+TERRA MATER e.V. Tierheim Guben	Am Klostervorwerk 1	03172	Guben	03561 4132	www.terra-mater.de/ueber-uns/tm-netzwerk/details/guben/	51.956	14.698
+Tierheim Leipzig	Gustav-Adolf-Allee 35	04158	Leipzig	0341 9117154	www.tierheim-leipzig.de	51.401	12.347
+Tierheim Delitzsch	Sausedlitzer Straße 23	04509	Delitzsch	03420251757	tierheim-delitzsch.de	51.563	12.386
+Tierheim Oellschütz	Oellschütz 10	04539	Groitzsch	034492 24266	http://www.tierheimoellschuetz.de/	51.126	12.337
+Tierheim Oelzschau	Straße der Freundschaft 62	04571	Rötha	034347 81633	tierschutzverein-leipziger-land.de/tierschutzverein-leipziger-land-e-v/hundepension/	51.219	12.531
+Tierheim Altenburg	Am Poschwitzer Park 3	04600	Altenburg	03447 834355	http://www.tierheimaltenburg.de/	51.0	12.461
+Tierheim Schmölln	Sommeritzer Straße 75	04626	Schmölln	034491 23909	www.tierheimschmoelln.de/	50.889	12.341
+Tierheim Schkortitz	Marthaweg 41	04668	Grimma		tsv-muldental.de/	51.207	12.783
+Tierheim Leisnig	Am Eichberg 11	04703	Leisnig	034321 13912	tierheim-leisnig.info	51.158	12.948
+Tierheim Wiesengrund	Lommatzscher Straße 11	04749	Jahnatal			51.203	13.165
+Tierheim Wurzen	Trauschkenweg 100	04808	Wurzen	03425 929580	www.tierheim-wurzen.com/	51.38	12.715
+Tierheim Eilenburg	Am Färberwerder 14	04838	Eilenburg	03423 758928	www.tierschutzzentrum-eilenburg.com/	51.49	12.665
+Tierheim der Stadt Halle (Saale)	Steffensstraße 18a	06114	Halle (Saale)	0345 5210 115	tierheim-halle.de/	51.498	11.979
+Tierheim am Sandgraben	Helftaer Hauptstraße 141	06295	Lutherstadt Eisleben	0176 45720765	www.tierheim-am-sandgraben.de/	51.493	11.573
+Tierheim Köthen	Fasanerie 2	06366	Köthen (Anhalt)	03496 555820	www.tierheim-koethen.de/	51.752	11.96
+Tierheim "Albert Schweitzer"	Valentina-Tereschkowa-Straße 50	06449	Aschersleben	03473 814946	www.tierheim-aschersleben.org/	51.761	11.479
+Tierheim Sangerhausen	Eschental 14	06526	Sangerhausen	03464 278308	tierheim-sangerhausen.de.tl/	51.484	11.283
+Städtisches Tierheim Zeitz	Naumburger Straße 60	06712	Zeitz	03441 219519	tierheim-zeitz.de/	51.057	12.112
+Tierheim Bitterfeld	Teichstraße 3	06749	Bitterfeld-Wolfen	03493 22037	www.tierheim-bitterfeld.de/	51.626	12.293
+Ein Heim für Tiere Dessau und Umgebung e.V.	Schwarzer Stamm 11	06842	Dessau-Roßlau			51.804	12.305
+Tierheim Dessau	Am Friedrichsgarten 20	06844	Dessau-Roßlau	0340 214443	www.tierschutzdessau.de	51.842	12.259
+Tierheim Wittenberg	Belziger Chaussee 18	06886	Lutherstadt Wittenberg	03491 79 49 232	www.tierheim-wittenberg.de/	51.891	12.622
+Tierheim Pflanzwirbach	Markleite	07407	Rudolstadt	03672 422410	www.tierheim-pflanzwirbach.de/	50.736	11.334
+Tierheim Gera	Franzosenweg 1	07546	Gera	0365 413066	www.gera.de/leben-in-gera/tiere/tierheim	50.903	12.061
+Tierheim Weida	Karl-Marx-Straße 6	07570	Weida	036603 238805	www.tierheimweida.de/	50.779	12.065
+Tierheim Jena e. V.	Artur-Becker-Straße 100	07745	Jena	03641 21092	http://www.tierheim-jena.de	50.874	11.59
+Tierheim Schleiz	An der Sommerbank 8	07907	Schleiz	03663 402 056	http://tierheim-schleiz.de	50.569	11.805
+Tierheim Greiz	Am Tierheim 3	07973	Greiz	03661 6443	tierheim-ostthueringen-ev.de/	50.623	12.187
+Tierheim Vielau	Tierheimweg 2	08141	Reinsdorf		http://www.tierheim-vielau.de/	50.685	12.524
+Tierheim Treuen	An der Gartenstraße 30	08233	Treuen		www.tierschutz-treuen.de/	50.54	12.296
+Tierheim Ellefeld	Schulstraße 28	08236	Ellefeld	03745 77372	tierschutz-auerbach.com/	50.483	12.384
+Tierheim Bockau	Muldenweg 8	08324	Bockau	0176 70154496	tierschutz-aue-szb.de	50.526	12.647
+Tierheim Unterheinsdorf	Wiesenweg 2	08468	Heinsdorfergrund	03765 65196		50.611	12.335
+Tierheim Limbach	Ziegeleiweg 2a	08491	Limbach	03765 382810	tierschutzverein-reichenbach.com	50.59	12.238
+Tierheim Plauen	Am Galgenberg 25	08527	Plauen	03741 431349	tierheim-kemmler.de/	50.48	12.145
+Tierheim Kandelhof	Am Kandelhof 1a	08538	Weischlitz	037433 5442	tierheim-kandelhof.de	50.408	11.969
+Tierasyl - Tiere in Not Chemnitz e.V.	Johannes-Dick-Straße 3-5	09123	Chemnitz		www.tierasyl-chemnitz.de/	50.786	12.885
+Tierfreunde helfen Tieren in Not e.V.	Goetheweg 127	09247	Chemnitz	037225927040	www.tierfreunde-helfen.de/	50.86	12.817
+Tierheim Langenberg Tierschutzverein Hohenstein-Ernstthal e.V.	Am Fichtenthal 16	09337	Callenberg	0372348124	www.tierheim-langenberg.org/	50.82	12.708
+Tierheim Waldfrieden	Waldfrieden 1	09366	Stollberg/Erzgebirge	037296 932678	www.tierschutzstollberg.de/	50.687	12.783
+Tierheim Neu-Amerika	Neu-Amerika 1	09456	Annaberg-Buchholz	03733 622 68 7	tierheim-annaberg-buchholz.de/	50.55	12.981
+Tierheim "Albert Schweitzer"	Münzbachtal 129	09599	Freiberg	03731 23670	tierheimfreiberg.de	50.945	13.325
+Tierheim Berlin	Hausvaterweg 39	13057	Berlin	030 768880	tierschutz-berlin.de/	52.575	13.545
+Tierheim Potsdam	Michendorfer Chaussee 111	14473	Potsdam	0176 51451775	tierschutzverein-potsdam.de	52.347	13.049
+Tierheim Falkensee	Dallgower Straße 104	14624	Dallgow-Döberitz	0176 56030670	tierheim-falkensee.de/	52.547	13.098
+Tierheim Rathenow	Bammer Landstraße 33c	14712	Rathenow	03385 510494	tierheim-rathenow.jimdofree.com/	52.597	12.391
+Tierschutzverein Brandenburg an der Havel e.V.	Caasmannstraße 16	14770	Brandenburg an der Havel	03381 304140	www.tierheim-brandenburg.de/	52.397	12.527
+Tierheim Verlorenwasser	Verlorenwasser 17	14806	Bad Belzig	033847 41890	www.tierheim-verlorenwasser.de/	52.196	12.478
+Tierheim T.I.E.R.E. Wiesenburg/Mark	Bahnhofstraße 120	14827	Wiesenburg/Mark			52.067	12.398
+Tierheim Luckenwalde	Jüterboger Straße 42	14943	Luckenwalde		http://www.tierheim-luckenwalde.de/	52.083	13.164
+Tierheim Wesendahl	Mühlenstraße 23	15345	Altlandsberg	03341 25147	www.tierheim-wesendahl.de/	52.594	13.834
+Tierheim Märkisch Buchholz	Am Tierheim 1	15757	Halbe	033765 80689	tierheimmb.wixsite.com/my-site-1	52.111	13.751
+Tierheim am See	Vogelsänger Chaussee 2	15890	Eisenhüttenstadt		tierheim-am-see.jimdoweb.com/about/	52.166	14.672
+Tierheim Ladeburg	Biesenthaler Weg 23	16321	Bernau	03338 38642	www.tierheim-ladeburg.de/	52.715	13.589
+Tierheim Neubrandenburg	Bergstraße 25	17033	Neubrandenburg	0395 3696484	www.hinterste-muehle.de/tierheim	53.543	13.273
+Tierheim Malchow	Lindenallee 42	17213	Malchow		tierheimmalchow.de/	53.49	12.417
+Tierheim Neustrelitz	Straße des Handwerks 2	17235	Neustrelitz	03981 400850	tierheim-neustrelitz.de	53.384	13.05
+Erika Kliemann-Tierheim	Erika-Kliemann-Weg 1	17291	Prenzlau	03984 8348615	http://www.prenzlauer-tierschutzverein.de	53.308	13.821
+Tierheim Berndshof	Berndshof 11a	17373	Ueckermünde	039771 26237	http://www.tierheim-berndshof.de	53.732	14.094
+Tierheim Greifswald	Am Wasserwerk 1	17498	Weitenhagen	03834 889 26 7	www.tierheim-greifswald-ev.de/	54.06	13.472
+Tierheim Rostock - Schlage	Birkenstraße 14	18196	Schlage	038208 357	www.tierheim-schlage.de/	54.018	12.268
+Tierheim Güstrow	Lange Stege 12	18273	Güstrow	01515 0876872	tierschutzverein-güstrow.de/	53.798	12.184
+Tierheim Laage	Pinnower Chaussee 3	18299	Laage	01514 4957823	tierheimlaage.de/	53.934	12.363
+Tierheim & Tierpension	Abbau Lanken 13	19336	Bad Wilsnack			52.956	11.911
+Tierheim Süderstraße	Neue Süderstraße 25	20537	Hamburg		www.hamburger-tierschutzverein.de/	53.546	10.067
+Tierheim Buchholz	Holzweg 25	21244	Buchholz in der Nordheide	04181 32673		53.337	9.9
+Tierheim Lüneburg gGmbH	Bockelmannstraße 3	21337	Lüneburg	04131 82424	www.tierschutzverein-lueneburg.de/	53.265	10.426
+Tierheim Einhorn e.V.	Senefelder Ring 46	21465	Reinbek	0171 5360631	www.einhornev.de	53.536	10.24
+Tierheim Schwarzenbek	Feldstraße 8	21493	Schwarzenbek	04151 7798	www.tierschutz-schwarzenbek.de/	53.504	10.473
+Tierheim Geesthacht	Lichterfelder Straße 10	21502	Geesthacht		www.tierschutz-geesthacht.de/	53.433	10.349
+Tierheim Klein Pampau		21514	Klein Pampau		www.katzenschutzverein-buechen.de/	53.489	10.603
+Tierheim Stade	Steinbeck 37a	21684	Stade	04141 66610	www.stadt-stade.info/buergerservice/dienstleistungen/tierheim-905000672-20390.html?myMedium=1&selected_kommune=20390	53.549	9.484
+Franziskus-Tierheim	Lokstedter Grenzstraße 7	22527	Hamburg	040 55492837	www.franziskustierheim.de/	53.597	9.943
+Tierheim Lübeck	Resebergweg 20	23569	Lübeck	0451 306911	tierschutz-luebeck.de	53.924	10.834
+Tierschutz Eutin und Umgebung e.V.	Diekstauen 5	23701	Eutin	0452173644	www.tierheim-eutin.de	54.148	10.6
+Tierheim Lübbersdorf	Lübbersdorfer Weg 6	23758	Oldenburg in Holstein	04361 3884	www.tierheim-luebbersdorf.de/	54.283	10.854
+Tierheim Bad Segeberg e.V.	Neuland 2	23795	Bad Segeberg	04551 6551	www.tierschutz-bad-segeberg.de/	53.935	10.293
+Tierheim Mölln	Zeppelinweg 13	23879	Mölln	04542 3683	www.tierschutz-moelln.de	53.604	10.673
+Tierheim Uhlenkrog Kiel	Uhlenkrog 190	24109	Kiel	0431 525464	tierheim-kiel.de	54.317	10.089
+Tierheim Kossau-Lebrade	An der B430	24306	Lebrade	04522 2389	http://www.tierheim-kossau-ploen.de	54.192	10.459
+Arche Grünthal	Schwansenstraße 91	24366	Loose			54.531	9.897
+Tierschutzverein Neumünster und Umgebung von 1932 e.V.	Geerdtsstraße 61	24537	Neumünster	04321 53779	www.tierheim-nms.de/	54.087	9.948
+Tierheim Henstedt-Ulzburg	Kirchweg 124e	24558	Henstedt-Ulzburg	04193 91833	tierheim-henstedt-ulzburg.de	53.811	9.977
+Tierschutzverein Gestrandete Pfötchen e.V.	Krusenhofer Weg 111	24647	Wasbek	0157 86220342	www.tierheim-wasbek.de/	54.085	9.934
+Tierheim Rendsburg		24768	Rendsburg	04331 4880	http://www.tierschutzverein-rendsburg.de	54.33	9.633
+Tierheim Schleswig	Ratsteich 25	24837	Schleswig		www.tierheim-sl.de/	54.532	9.55
+Tierheim Flensburg	Westerallee 138	24941	Flensburg	046151598		54.782	9.397
+Tierheim Elmshorn	Justus-von-Liebig-Straße 1	25335	Elmshorn	04121 84921	www.tierheim-elmshorn.de/	53.776	9.655
+Tierheim Tensbüttel	Dellbrückweg 10	25767	Tensbüttel-Röst		www.tierschutzverein-dithmarschen.de/	54.107	9.224
+Tierheim Ahrenshöft/Steinberg	Steinberg 1	25853	Ahrenshöft	048466127	tierheim-ahrenshoeft.de/	54.554	9.093
+Tierhuus Insel Föhr e.V.	Hemkweg 17a	25938	Wyk auf Föhr	01633333770	www.tierrettung-föhr.de	54.695	8.573
+Tierheim Sylt	Keitumer Landstraße 106	25980	Sylt		tierheim-sylt.de/	54.9	8.349
+Tierheim Oldenburg	Nordmoslesfehner Straße 412	26131	Oldenburg		www.tierheim-ol.de/	53.109	8.14
+Tierheim Wilhelmshaven	Ladestraße 6	26389	Wilhelmshaven	0442172172	tierheim-whv.de	53.52	8.084
+Tierheim Aurich	Eheweg 24	26607	Aurich	04941 71922	tierheim-aurich.info/	53.493	7.507
+Tierheim Emden	Zum Buschplatz 6	26725	Emden	04921 28676	http://www.tierheim-emden.de	53.358	7.225
+Tierheim Rheiderland	Deichstraße 10	26826	Stapelmoor	04951 2459	www.tierschutz-rheiderland.de	53.133	7.362
+Tierheim Lindern		27232	Sulingen	04271 6569	www.tierheim-lindern.de	52.665	8.83
+Tierheim Cuxhaven	Altenwalder Chaussee 217	27472	Cuxhaven	04721 711676	www.tierheim-cuxhaven.com/	53.835	8.681
+Tierheim Bremerhaven	Vieländer Weg 137	27574	Bremerhaven	0471 83257	www.tierschutz-bremerhaven.eu/	53.512	8.621
+Tierheim & Pension Bergedorf	Am Eckerkamp 15	27777	Ganderkesee	04222 8058747	http://www.tierheim-bergedorf.de/	53.02	8.45
+Tierheim Bremen	Hemmstraße 491	28357	Bremen		www.bremer-tierschutzverein.de	53.114	8.821
+Waldtierheim Celle	Im Sande 3	29227	Celle	05141 32900	www.tierfreunde-celle.de/	52.606	10.131
+Tierheim Salzwedel		29488	Lübbow		www.tierheim.com/sachsen-anhalt/tierheim-hansestadt-salzwedel/	52.882	11.172
+Tierheim Uelzen	Kuhteichweg 4	29525	Uelzen		www.tierheimuelzen.de	52.977	10.553
+Tierheim Hodenhagen	Heerstraße 52	29693	Hodenhagen	05164 1626	www.tierheim-hodenhagen.de	52.79	9.588
+Heim für Tiere		30629	Hannover	0176 81712781	www.gnadenhof-misburg.de	52.393	9.867
+Tierheim Hannover	Evershorster Straße 80	30853	Langenhagen	0511 973398 0	www.tierheim-hannover.de/	52.467	9.72
+Tierheim Barsinghausen	Ludwig-Jahn-Straße 11a	30890	Barsinghausen		www.tierschutzverein-barsinghausen.de	52.296	9.462
+Tierheim des Tierschutzverein Peine	Fritz-Stegen-Allee 20	31226	Peine	05171 525 58	tierheim-peine.de/	52.311	10.229
+Tierheim Burgdorf	Friederikenstraße 46	31303	Burgdorf		www.tierheim-burgdorf.de	52.449	10.023
+Tierheim Stadthagen	Herminenstraße 83	31655	Stadthagen	05721 3341	www.tierheimstadthagen.de	52.346	9.201
+Tierschutzverein Hameln u.Umgebung e.V.	Klütstraße 127	31787	Hameln	05151 61550	http://tierheim-hameln.com/	52.107	9.326
+Tierheim Bad Salzuflen	Ziegelstraße 76	32105	Bad Salzuflen		www.tierheim-badsalzuflen.de/	52.087	8.718
+Tierheim Bünde-Ahle	Zum Tierheim 8	32257	Bünde		tierschutzverein-herford.de	52.191	8.501
+Tierheim Lübbecke	Heuweg 141	32312	Lübbecke	05741 747 2	http://www.tierheim-luebbecke.de/	52.329	8.64
+Tierheim Minden		32419			http://www.tierschutzverein-minden.de	52.314	8.982
+Tierheim Eichenhof	Brommersiek 18	32602	Vlotho		tierheim-vlotho.de/	52.108	8.838
+Tierheim Detmold	Zum Dicken Holz 19	32758	Detmold	05231 24468	www.tierheimdetmold.de	51.954	8.921
+Tierheim Albert Schweitzer	Bad Lippspringer Straße 52	33100	Paderborn			51.75	8.825
+Tierschutzverein und Tierheim "Tiere in Not e.V. Paderborn"	Hermann-Löns-Straße 72	33104	Paderborn	05254 12355	www.tierheim-paderborn.de	51.757	8.705
+Tierheim Gütersloh	In der Worth 116	33334	Gütersloh	05241 400922	tierheim-guetersloh.de	51.874	8.417
+Tierheim Bielefeld	Kampstraße 132	33659	Bielefeld		www.tierheim-bielefeld.de	51.946	8.554
+Tierheim Wau-Mau-Insel	Schenkebier Stanne 20	34128	Kassel	0561 8615680	wau-mau-insel.bmtev.de/	51.34	9.474
+Tierhafen Bad Karlshafen	Wiesenfeld 4	34385	Bad Karlshafen		tierhafen.bmt-tierschutz.de/	51.653	9.487
+Tierheim Korbach	Mönchepfad 7	34497	Korbach	05631 7847	www.tierheim-korbach.de	51.292	8.858
+Tierheim Bad Wildungen	Zum Dachsköppel 11	34537	Bad Wildungen	05621 2763	www.tierheim-bad-wildungen.de/	51.127	9.118
+Tierheim Beuern	Steinbruchsweg 1a	34587	Felsberg	05662 6482	www.tierheim-beuern.com/	51.11	9.455
+Tierheim Marburg	Bahnhaus 7	35043	Marburg	06421 46792	www.tierheim-marburg.de/	50.785	8.761
+Tierheim Frankenberg	Sachsenberger Straße 1b	35066	Frankenberg (Eder)	06451 6309	http://tierheim-frankenberg.de/	51.079	8.81
+Tierheim Gießen	Vixröder Straße 16	35396	Gießen	0641 52251	tsv-giessen.de	50.611	8.727
+Tierschutzverein Butzbach und Umgebung e.V.	Himmrichsweg	35510	Butzbach		tierheim-butzbach.de/	50.438	8.681
+Tierheim Dillenburg	Dillfeld 1	35683	Dillenburg		tierheim-dillenburg.de/	50.745	8.271
+Tierheim Fulda-Hünfeld e. V.	Geißhecke 6	36039	Fulda	0661 607413	tierheim-fulda.de	50.592	9.698
+Tierheim Bad Hersfeld	Am Ententeich 23	36251	Bad Hersfeld	06621 64 64 0	www.tierheim-hersfeld.de/	50.886	9.729
+Tierheim Lauterbach	Vaitsbergstraße 35	36341	Lauterbach	06641 1516	tierheim-lauterbach.de/	50.642	9.417
+Tierheim Wartburgkreis e.V.	Vitzeroadaer Straße 15	36469	Bad Salzungen	036963 22704	tierheimverein-wartburgkreis.jimdosite.com/	50.873	10.086
+Tierheim Duderstadt	Mühlhäuser Straße 99	37115	Duderstadt	05527 4677	www.tierheim-duderstadt.de/	51.499	10.272
+Tierheim Northeim	Am Auewäldchen	37154	Northeim	05551 52437	tierheim-northeim.de	51.713	10.013
+Tierheim Eschwege	Thüringer Straße 36	37269	Eschwege	05651 1733	tierheim-eschwege.de/	51.195	10.037
+Tierheim Heilbad Heiligenstadt	Auf der Rinne 38	37308	Heilbad Heiligenstadt			51.367	10.153
+Tierheim Osterode	An der Leege 25	37520	Osterode am Harz			51.712	10.278
+Tierheim Holzminden	Allernbusch 2	37603	Holzminden	05531 1774	www.tierheim-holzminden.de/	51.799	9.455
+Tierheim Salzgitter		38259	Salzgitter Gitter		www.tierheim-sz.de	52.052	10.384
+Tierheim und Tierschutz-verein Wolfenbüttel e.V.	Am Rehmanger 14	38304	Wolfenbüttel		www.tierschutzverein-wolfenbuettel.eu/	52.159	10.504
+Tierheim Helmstedt	Pastorenweg 16	38350	Helmstedt	05351 3580	www.tierheim-helmstedt.de/	52.236	10.992
+Tierheim Schöningen		38364	Schöningen		www.tierheim-schöningen.de/	52.129	10.981
+Tierheim Ahlum	Im Winkel 51	38489	Rohrberg	039007 41000	www.tierhilfsdienst.de	52.693	11.008
+Tierschutzzentrum Ribbesbüttel	Peiner Landstraße 12	38551	Ribbesbüttel		www.tierschutz-gifhorn.de	52.437	10.51
+Tierheim Goslar	Clausthaler Straße 34	38644	Goslar	05321 40044	www.tierschutz-goslar.de/	51.888	10.4
+Tierheim Derenburg	Im freien Felde	38895	Blankenburg (Harz)	039453 215	www.tierheim-derenburg.eu/	51.882	10.92
+Tierheim Magdeburg	Rothenseer Straße 80	39124	Magdeburg	0391 2537631	www.magdeburg.de/tierheim	52.158	11.655
+Tierheim Schönebeck	Barbyer Straße 9c	39218	Schönebeck (Elbe)	03928 7294901	www.tierheim-sbk.de	52.02	11.752
+Tierheim Burg	Ausbau 2A	39288	Burg	03921 985032	http://www.tierheim-burg.de	52.297	11.801
+Tierheim Wolmirstedt	Angerstraße 4B	39326	Wolmirstedt	039201 22314	http://www.tierheim-wolmirstedt.de	52.245	11.64
+Tierheim Satuelle	Hauptstraße 67A	39345	Haldensleben	039058 3012	http://www.satuelle-tierheim.de	52.329	11.38
+Tierheim „Edith Vogel“ Stendal-Borstel	Eichstedter Weg 10	39576	Stendal	03931 216363	www.tierheim-stendal-borstel.de/	52.645	11.84
+Tierheim Gardelegen	Bismarker Straße 79	39638	Gardelegen	03907 715105	www.tierheim-gardelegen.de/	52.55	11.412
+Tierheim Düsseldorf	Rüdigerstraße 1	40472	Düsseldorf	0211 651850	www.tierheim-duesseldorf.de/	51.261	6.822
+Tierheim Hilden	Im Hock 5,7	40721	Hilden	02103 54574	www.tierheim-hilden-ev.de/	51.174	6.903
+Tierheim Mönchengladbach	Hülserkamp 74	41065	Mönchengladbach	02161 602214	http://www.tierschutz-moenchengladbach.de/	51.204	6.486
+Tierheim Neuss-Bettikum	Im Kamp 16	41470	Neuss	02137 6672	www.tierheim-bettikum.de/	51.149	6.713
+Tierheim Dormagen	Bergiusstraße 1	41540	Dormagen	02133 976550	tierheim-dormagen.de/	51.059	6.824
+Tierheim Oekoven	Neurather Straße 3	41569	Rommerskirchen	021837592	www.tierschutzverein-rhein-kreis-neuss.de	51.062	6.653
+Tierheim Solingen	Strohn 3	42659	Solingen	0212 42066	www.tierheim-solingen.de	51.139	7.123
+Tierheim Remscheid & Radevormwald	Schwelmer Straße 86	42897	Remscheid	02191 64252	tierheim-remscheid.de/	51.206	7.274
+Tierheim Wermelskirchen		42929	Wermelskirchen	02196 5672	www.tierheimwermelskirchen.de/	51.152	7.172
+Tierschutzzentrum Dortmund	Hallerey 39	44149	Dortmund		www.dortmund.de/themen/tiere/tierschutzzentrum/index-2.html	51.516	7.413
+Tierheim Herne-Wanne	Hofstraße 51	44651	Herne	02325 62413	www.tierheim-herne-wanne.de/	51.508	7.147
+Tierheim Essen	Grillostraße 24	45141	Essen	0201 83 72 350	www.tierheim-essen.de/	51.47	7.009
+Tierheim Recklinghausen		45659	Recklinghausen	02361 67593	www.tierheim-recklinghausen.de	51.586	7.192
+Tierheim Gelsenkirchen	Willy-Brandt-Allee 449	45892	Gelsenkirchen	0209 72241	tierheim-gelsenkirchen.de	51.551	7.106
+Tierheim Dorsten		46282	Dorsten		http://www.tierheim-dorsten.com/	51.667	6.999
+Tierheim Bocholt	Wiener Allee 28	46397	Bocholt	02871 23153	tierheimbocholt.de/	51.856	6.655
+Städtisches Tierheim Duisburg	Lehmstraße 12	47059	Duisburg	0203 935509 0	tierheimduisburg.de/	51.434	6.743
+Tierheim Moers	Am Peschkenhof 34	47441	Moers	02841 21202	www.tierheim-moers.de	51.442	6.596
+Tierherberge Kamp-Lintfort	Am Drehmannshof 2	47475	Kamp-Lintfort	02842 9283213	www.tierherberge-kamp-lintfort.de/	51.485	6.551
+Tierheim Krefeld	Flünnertzdyk 190	47802	Krefeld	02151 562137	www.tierheim-krefeld.de/	51.365	6.558
+Tierheim Münster	Dingstiege 71	48155	Münster	0251 326280	www.tierheim-muenster.de	51.982	7.674
+Tierheim der Tierfreunde Münster	Kötterstraße 198	48157	Münster	0251 325058	tierfreunde-ms.de	51.988	7.728
+Tierheim Nordkreis Coesfeld	Flamschen 3b	48651	Coesfeld		tsv-coesfeld-duelmen.de/	51.927	7.133
+Julias Tierheim	Sabstätte 44	48683	Ahaus	02561 8660850	www.julias-tierheim.de/	52.047	6.945
+Tierheim Osnabrück - Hellern	Zum Flugplatz 3	49078	Osnabrück	0541 441232	tierschutz-osnabrueck.de/	52.27	7.982
+Tierschutzverein Meppen u.U. e.V.	Fuchsweg 2	49733	Haren (Ems)	05932 4095	www.tsv-meppen.de/	52.771	7.18
+Tierheim Lingen	Husarenstraße 3	49811	Lingen (Ems)	0591 66264	www.tierheim-lingen.de/	52.541	7.341
+Kippen Hof Tierheim	Dorfweg 14	49835	Wietmarschen			52.559	7.156
+Tierheim Bergheim	Am Kreuzweg 2	50129	Bergheim	02271 753954	tierheim-bergheim.bmtev.de/	50.977	6.665
+Tierheim Helenenhof	Höninger Weg 98	50354	Hürth		tierheim-huerth.de/	50.893	6.919
+Konrad-Adenauer-Tierheim	Vorgebirgstraße 76	50969	Köln	0221 38 18 58	www.tierheim-koeln-zollstock.de/	50.918	6.946
+Tierheim Köln-Dellbrück	Iddelsfelder Hardt 1	51069	Köln	0221 684926	tierheim-koeln-dellbrueck.bmtev.de/	50.962	7.087
+Tierheim Leverkusen	Reuschenberger Straße 100	51379	Leverkusen		www.tsvlev.de/	51.065	6.986
+Tierheim Rhein Berg		51515	Kürten	02268 6292	www.tierschutz-rbk.de/	51.035	7.27
+Tierheim Wipperfürth	Kaplansherweg 1	51688	Wipperfürth	02267 3770	www.tierheim-wipperfuerth.de/	51.101	7.346
+Tierheim Aachen	Feldchen 26	52070	Aachen	0241 9204250	tierheim-aachen.de	50.799	6.113
+Tierheim Düren	Am Tierheim 2	52355	Düren		www.tierschutzverein-dueren.de/	50.764	6.503
+Tierheim Heinsberg	Stapper Straße 85	52525	Heinsberg	02452 7773	http://www.tierheim-heinsberg.de/	51.082	6.082
+Tierheim Albert Schweitzer	Lambareneweg 2	53119	Bonn	0228 636995	www.tierheimbonn.de/	50.739	7.071
+Tierheim Remagen		53424	Remagen		tierheim-remagen.de/	50.578	7.219
+Tierheim Troisdorf	Siebengebirgsallee 105	53840	Troisdorf	02241 127770 0	www.tierheim-troisdorf.de/	50.808	7.173
+Tierheim Mechernich		53894	Mechernich	02443 31236	www.tsv-mechernich.de/	50.593	6.674
+Tierheim Kall	Heinkelstraße 8	53925	Kall		www.tsv-kall.de/	50.548	6.573
+Tierheim Trier	Heidenberg 1	54294	Trier			49.709	6.568
+Eifeltierheim Altrich		54518	Altrich	06571 9552121	www.eifeltierheim-altrich.de/	49.963	6.918
+Tierheim Mainz	Zwerchallee 13-15	55120	Mainz	06131 687066	www.tierheim-mainz.de/	50.019	8.241
+Tierschutzverein Bad Kreuznach e.V.	Rheingrafenstraße 120	55543	Bad Kreuznach	0671 8960296	www.tierheim-bad-kreuznach.de/	49.819	7.865
+Tierheim Oberstmuhl	Hohlstraße 86	55743	Idar-Oberstein		http://www.tierheim-idar-oberstein.de	49.688	7.325
+Tierheim Koblenz	Zaunheimer Straße 26	56072	Koblenz	0261 406380	tierheim-koblenz.ev-web.de/	50.351	7.505
+Tierheim Montabaur	Zur Hüttenmühle 5	56410	Montabaur	02602 180826	www.tierheim-montabaur.de/	50.438	7.805
+Tierheim Neuwied - Ludwigshof	Ludwigshof 1	56567	Neuwied		www.tierheim-neuwied.de/	50.474	7.447
+Tierheim Andernach	Augsbergweg 62	56626	Andernach	02632 44343	www.tierschutzverein-andernach.de	50.439	7.424
+Tierheim Mayen	In der Pluns 1	56727	Mayen	0265177438	tierschutzverein-mayen.de	50.313	7.245
+Tierheim Siegen	Heidenbergstraße 91	57072	Siegen	0271 313770	www.tierheim-siegen.de/	50.859	8.005
+Tierheim Olpe	Brackenweg 3	57462	Olpe			51.012	7.829
+Städtisches Tierheim	Hasselstraße 15	58091	Hagen	02331 406661	tierschutzverein-hagen.de/	51.35	7.489
+Tierheim Schwerte	Am Gartenbad 7	58239	Schwerte	02304 61249	www.tierheim-schwerte.de	51.427	7.541
+Tierheim Witten, Wetter und Herdecke	Wetterstraße 77	58453	Witten	02302 64450	www.tierheim-witten.de/	51.409	7.354
+Tierheim Dornbusch	Dornbusch 1	58579	Schalksmühle	02355 6316	tierheimdornbusch.de	51.267	7.584
+Tierheim Iserlohn	Hugo-Schultz-Strasse 15	58640	Iserlohn	02371 41293	tierheim-iserlohn.de/	51.402	7.692
+Tierheim Hamm	Gallberger Weg 55	59063	Hamm	02381 872465	www.tierheim-hamm.eu/	51.661	7.812
+Mammut Tierheim	Zur Angel 20	59227	Ahlen	02528 3630	www.tierschutzverein-ahlen.de/home.html	51.826	7.914
+Tierschutz Soester Börde e.V.	Birkenweg 10	59494	Soest	02921 15241	www.tierheim-soest.de	51.578	8.149
+Tierheim Elisabethenhof	Siedlerstraße 2	61203	Reichelsheim	06035 9611 0	tierheim-elisabethenhof.bmtev.de/	50.33	8.83
+Tierheim Wetterau	Brunnenweg	61231	Bad Nauheim	06032 6335	www.tierheim-wetterau-ev.de/	50.364	8.774
+Tierheim Hochtaunus	Forsthausweg 15	61440	Oberursel (Taunus)		www.tierheim-hochtaunus.de/	50.222	8.549
+Tierheim Gelnhausen	Am Galgenfeld 37	63571	Gelnhausen		www.tierheim-gelnhausen.org/de2/Home/index_home.htm	50.202	9.17
+Tierheim am Schönbusch	Wailandtstraße 15	63741	Aschaffenburg	06021 89260	www.tierheim-aschaffenburg.de	49.949	9.1
+Tierheim Miltenberg	Am Hundsrück 3	63924	Kleinheubach	0937180234	www.tierheim-kleinheubach.de/	49.71	9.218
+Tierheim Darmstadt	Alter Griesheimer Weg 197	64293	Darmstadt	06151 89 14 70	www.tsv-darmstadt.de/	49.869	8.602
+Tierheim Pfungstadt	Außerhalb 80	64319	Pfungstadt	06157 5430	www.tierheim-pfungstadt.de/	49.813	8.585
+Tierherberge Egelsbach		64390	Erzhausen	06103 49336	www.tierherberge-egelsbach.de/	49.962	8.634
+Tierheim Heppenheim	Außerhalb 65	64646	Heppenheim	06252 72637	www.tierheim-heppenheim.de/	49.638	8.599
+Tierheim Würzberg	Hesselbacher Straße 30a	64720	Michelstadt		http://www.odenwaldtierheim.de	49.644	9.068
+Serengeti Tierheim	Großwiesenweg 55	64807	Dieburg	06071 82 77 99	serengeti-dieburg.de	49.915	8.846
+Tierheim Babenhausen	Außerhalb Babenhausen 41	64832	Babenhausen	06073 64299	www.tierheim-babenhausen-hessen.de/	49.963	8.969
+Tierheim Wiesbaden	Spelzmühlweg 1	65187	Wiesbaden	0611 74516	http://www.tierschutzverein-wiesbaden.de/	50.055	8.256
+Tierheim Rüsselsheim	Stockstraße 60	65428	Rüsselsheim am Main		tierheim-ruesselsheim.de/	49.977	8.457
+Tierheim Diez	Aarstraße	65558	Diez	06432 6638	tierschutzverein-diez.de/	50.355	8.035
+Tierheim Hattersheim	Tierheimweg 1	65795	Hattersheim am Main	06190 73289	tierheimhattersheim.de	50.065	8.466
+Tierheim am Arboretum	Eschborner Straße 36	65843	Sulzbach (Taunus)	06196 72628	www.tierschutzverein-bad-soden-sulzbach.de/	50.133	8.542
+Tierheim Nied	Nieder Kirchweg	65934	Frankfurt am Main	069 399111	tierheim-nied.de	50.093	8.575
+Bertha-Bruch-Tierheim	Folsterweg 101	66117	Saarbrücken	0681 53530	tierheim-saarbruecken.de/	49.215	6.962
+Tierheim Zweibrücken	Ernstweilertalstraße 97	66482	Zweibrücken			49.262	7.351
+Hedwig-Trampert Tierheim	Bruchweg 60	66763	Dillingen/Saar	06831 71552	www.hedwig-trampert-tierheim.de/	49.369	6.709
+Tierheim Pirmasens	Am Sommerwald 255	66953	Pirmasens	06331 65977	tierheim-pirmasens.de/	49.223	7.636
+Tierheim Ludwigshafen		67057	Ludwigshafen am Rhein		http://www.tierheim-ludwigshafen.de/	49.472	8.414
+Tierheim Kirchheimbolanden	Am Greinerweg 2	67292	Kirchheimbolanden	06352 740033	www.tierheim-kirchheimbolanden.de/	49.676	8.01
+Tierheim Haßloch		67454	Haßloch		www.tierschutzverein-hassloch.de/	49.358	8.227
+Tierheim Worms	Ludwigslust 2	67547	Worms	06241 23066	www.tierheimworms.de/	49.618	8.369
+Tierheim Kaiserslautern	Altes Forsthaus 11	67661	Kaiserslautern	0631 3503667	www.tierheim-kaiserslautern.de	49.44	7.655
+Tierheim Mannheim	Max-Planck-Straße 101	68169	Mannheim	0621 311151	www.tierheim-mannheim.de/	49.536	8.433
+Tierheim Viernheim	Alte Mannheimer Straße 4	68519	Viernheim		http://www.tierheim-viernheim.de	49.525	8.556
+Tierheim Lampertheim	Kurpfalzstraße 22	68623	Lampertheim	06206 3732	tierheim-lampertheim.de/	49.601	8.493
+Tierheim Heidelberg	Gewann Schafwedel 3	69124	Heidelberg		www.tierschutzverein-hd.de/	49.398	8.668
+Tierheim Tom Tatze	Nußlocher Straße 108	69190	Walldorf	06227 1057	www.tierschutz-wiesloch-walldorf.de/	49.309	8.666
+Tierheim Weinheim	Tullastraße 3	69469	Weinheim	06201 62224	www.tierheim-weinheim.de/	49.545	8.623
+Tierheim Stuttgart	Furtwänglerstraße 150	70195	Stuttgart		http://rettet-das-tierheim-stuttgart.de/	48.786	9.134
+Kreistierheim Böblingen	Herrenberger Straße 210	71034	Böblingen	07031 6632751	http://www.kreistierheim-bb.de/	48.674	8.974
+Tierheim Ludwigsburg „Franz von Assisi“		71642	Ludwigsburg	07141 250410	www.tierheim-lb.de/	48.915	9.196
+Tierheim Vaihingen Enz	Enzgasse 56	71665	Vaihingen an der Enz	07042 98386	www.tierheim-vaihingen.de/	48.923	8.953
+Tierheim Tübingen	Äschach 1	72072	Tübingen	07071 31831	www.tierschutzverein-tuebingen.de	48.513	9.088
+Tierheim Renate Lang		72160	Horb am Neckar		www.tierhilfsdienst.de	48.482	8.67
+Kreistierheim Sigmaringen	Badstraße 30	72488	Sigmaringen	07571 3313	www.tierheim-sigmaringen.de/de/index.php	48.078	9.226
+Tierheim Reutlingen	1-3	72766	Reutlingen	07121 14480660	www.tierschutzverein-reutlingen.de	48.521	9.248
+Tierschutzzentrum Pfullingen	Gönninger Straße 201	72793	Pfullingen	07121 82017 20	tierheim-pfullingen.de	48.452	9.201
+Tierheim Göppingen u.U.	Beim Ödegarten 1	73035	Göppingen	07161 78969	www.tierheim-goeppingen.de/	48.7	9.627
+Tierherberge Donzdorf	Im Lautergarten 5	73072	Donzdorf			48.697	9.817
+Tierheim Türkheim		73337	Bad Überkingen		http://www.tierschutz-geislingen.de/	48.584	9.792
+Tierheim Dreherhof		73434	Aalen	07366 5886	http://www.dreherhof.de/index.html	48.851	10.02
+Tierheim Heilbronn	Franz-Reichle-Straße 20	74078	Heilbronn	07131 22822	www.heilbronner-tierschutz.de/	49.182	9.153
+Tierschutzverein Crailsheim	Am Tierheim 4	74564	Crailsheim	07951 294777	www.tierheim-crailsheim-ev.de/	49.153	10.062
+Tierheim Dallau	Talweg 15	74834	Elztal	06261 893237	http://www.tierheim-dallau.de/	49.385	9.2
+Tierheim Sinsheim		74887		07261 63324	tierheim-sinsheim.de/	49.255	8.86
+Tierschutzverein Pforzheim e. V.	Hinter der Warte 37	75177	Pforzheim	07231 154133	www.tierheim-pforzheim.de/	48.909	8.724
+Tierschutzhof Karlsruhe	Lohwiesenweg 16	76114	Karlsruhe		www.tierschutzhof-karlsruhe.de/	48.981	8.38
+Tierheim Karlsruhe	Hermann-Schneider-Allee 20	76189	Karlsruhe		www.tierheim-karlsruhe.de/	49.004	8.318
+Tierheim Ettlingen	Am Baggersee 5	76275	Ettlingen	07243 93612	tierschutzverein-ettlingen.info/	48.916	8.37
+Tierheim Rastatt	Klärwerkstraße 2	76437	Rastatt	07222 21424	www.tierheim-rastatt.de/	48.883	8.203
+Tierheim Baden-Baden	Märzenbachweg 15	76534	Baden-Baden	072217687	www.tierheimbadenbaden.de/	48.745	8.275
+Tierheim Maria Höffner	Rodenweg 1	76829	Landau in der Pfalz		www.tierheim-landau.de	49.212	8.134
+Tierherberge Offenburg	Am Flugplatz 2c	77656	Offenburg			48.453	7.919
+Tierheim Kehl	Alte Landstraße 3	77694	Kehl	07851 1755	www.kehler-tierheim.de	48.574	7.827
+Tierheim "Maria Münter"	Läufelsbergweg 4	77833	Ottersweier	07223 24320	http://www.tierheim-maria-muenter.de/	48.662	8.118
+Tierheim Achern	Neulandstraße 22	77855	Achern	07841 6406864	www.tierschutz-achern.de	48.638	8.064
+Tierheim Lahr	Flugplatzstraße 111	77933	Lahr/Schwarzwald		tierheim-lahr.de/	48.355	7.835
+Kreistierheim Schwarzwald-Baar-Kreis	Im Haberfeld 95	78166	Donaueschingen	0771 1589897	www.tierheim-donaueschingen.de/	47.948	8.52
+Tierheim Radolfzell-Mettnau	Schießhüttenweg 4/2	78315	Radolfzell am Bodensee	07732 7463	www.tierschutzverein-radolfzell.org	47.74	8.981
+Tierschutzheim Konstanz	Mühlenweg 48	78467	Konstanz			47.685	9.133
+Tierheim Tuttlingen	Beim Tierheim 1	78532	Tuttlingen	07461 3772	www.tierheim-tuttlingen.de/	47.967	8.849
+Tierschutzzentrum Ehrenkirchen	Lindenstraße 29	79238	Ehrenkirchen		www.tierrettung-freiburg.de/	47.952	7.736
+Tierheim Emmendingen	Am Elzdamm 35	79312	Emmendingen	07641 2981	http://www.tierheim-emmendingen.de/	48.124	7.834
+Tierheim Hauingen	Heilisau 3	79541	Lörrach			47.647	7.709
+Emma-Paolini-Tierheim	Am Sohleck 18	79576	Weil am Rhein	07621 71112	www.tierschutzverein-weil.de/DasTierheim/UnserTierheim	47.582	7.627
+Tierheim München	Brukenthalstraße 6	81829	München	089 921 000 88	tierschutzverein-muenchen.de/	48.139	11.666
+Tierheim Starnberg	Franziskusweg 32	82319	Starnberg	08151 8782	tierheim-starnberg.de/	48.014	11.354
+Tierheim Garmisch-Partenkirchen	Schmalenau 2	82467	Garmisch-Partenkirchen	08821 55967	tierheim-garmisch.de/	47.489	11.058
+Josefa-Burger-Tierheim	Leitenstraße 67	82538	Gelting	08171 27818	www.tierheim-gelting.de	47.885	11.441
+Tierheim Rosenheim	Am Gangsteig 54	83059	Kolbermoor	08031 96068	http://www.tierschutzverein-rosenheim.de/	47.855	12.082
+Tierheim Ostermünchen	Oberrainer Feld 20	83104	Tuntenhausen	08067 180301	www.tierheim-ostermuenchen.de	47.938	12.048
+Tierheim Traunstein	Trenkmoos 8	83362	Surberg	0861 3949	www.tierheim-traunstein.de/	47.887	12.651
+Tierheim Rottach-Egern	Weißachaustraße 46	83700	Rottach-Egern	08022 5466	www.tierheim-rottach.de/	47.668	11.765
+Tierheim Heinzelwinkl		84174	Eching	08709 1723	tierheim-landshut.de/	48.5	12.087
+Tierheim Winhöring	Am Tierheim 1	84543	Winhöring		www.tierheim-winhoering.de/	48.258	12.698
+Tierheim Erding	Am Jagdhaus 3	85461	Bockhorn	08122 95 97 500	www.tierschutzverein-erding.de	48.293	11.989
+Tierheim Ebersberg	Gewerbepark Nord-Ost 11	85560	Ebersberg	08092 2470646	tierschutz-ebersberg.de/	48.097	11.964
+Tierheim Lech-Arche	Neue Bergstraße 101	86316	Friedberg		www.tierschutzverein-augsburg.de/	48.397	10.95
+Tierheim Neuburg-Schrobenhausen	Tierheim 1	86643	Rennertshofen	08431 44288	www.tierschutzverein-neuburg.de/	48.748	11.126
+Tierheim Hamlar	Unterfeldstraße 1	86663	Hamlar	0906 22138	www.tierschutz-donauwoerth.de/	48.708	10.828
+Tierheim Nördlingen	Schwallmühlstraße 2	86720	Nördlingen	090811388	www.tierheim-noerdlingen.de/	48.864	10.498
+Tierheim Landsberg	Schongauer Straße 88	86899	Landsberg am Lech	08191 50110	tierschutzverein-landsberg.de	48.028	10.863
+Tierheim Weilheim-Schongau	Wielenbachstraße 15	86956	Schongau	08861 9854	www.tierheim-weilheimschongau.de/	47.812	10.924
+Tierheim Marktoberdorf	Engratsrieder Straße 2	87616	Marktoberdorf	08342 5676	thmod.de/	47.769	10.583
+Tierheim Beckstetten	Bahnhofstraße 16	87660	Jengen	08241 3912	http://www.tierheim-beckstetten.de/	47.975	10.677
+Tierheim Rieden	Bachtalstraße 38	87669	Rieden am Forggensee	08362 3390	www.tierheim-rieden.de/	47.624	10.725
+Tierheim Memmingen	Am Vogelsbrunnen 15	87700	Memmingen	08331 81076	http://www.tierheim-memmingen.de/	48.0	10.189
+Tierheim Friedrichshafen	Messestraße 224	88046	Friedrichshafen	07541 63 11	http://www.tierheim-friedrichshafen.de/	47.678	9.516
+Tierheim Lindau e.V.	Fraunhoferstraße 40	88131	Lindau (Bodensee)	08382 72365	http://tierheim-lindau.de/	47.535	9.734
+Tierheim Berg		88276	Berg	0751 41778	www.tierheim-berg.de/	47.829	9.585
+Pater-Agnellus-Schneider-Tierheim	Hubertusweg 10	88397	Biberach an der Riß			48.115	9.811
+Tierheim Überlingen	Unterschiffle 1	88662	Überlingen		www.tierheim-ueberlingen.de	47.791	9.143
+Tierheim Ulm	Örlinger-Tal-Weg 40	89081	Ulm	0731 65906	www.tierheim-ulm.de/	48.413	9.996
+Kreistierheim Weißenhorn	Ulmer Straße 31	89264	Weißenhorn	07309 425282	www.tierheimweissenhorn.de	48.309	10.133
+Tierheim “Arche Noah”	Heidenheimer Straße 21A	89312	Günzburg	08221 30331	tierheim-guenzburg.de/	48.466	10.266
+Tierheim Höchstädt	Wertinger Straße 28c	89420	Höchstädt an der Donau		www.tierheim-hoechstaedt.de/	48.605	10.584
+Kreistierheim Heidenheim	Wilhelmstraße 300	89518	Heidenheim an der Brenz	07321 41100	www.kreistierschutzverein.de	48.68	10.106
+Tierheim Nürnberg	Stadenstraße 90	90491	Nürnberg	0911 919890	tierheim-nuernberg.de/	49.487	11.143
+Tierschutzhaus Fürth	Stadelner Hard 2b	90765	Fürth	0911 7659112	www.tsh-fuerth.de	49.501	10.984
+Tierheim Erlangen	Bayreuther Straße 70	91054	Erlangen	09131 207788	www.tierheim-erlangen.de/	49.612	11.0
+Tierheim Hersbruck	Hopfau 2a	91217	Hersbruck	09151 6095923	www.hersbrucker-tierheim.com/	49.501	11.424
+Tierschutzverein Forchheim e.V.	Zur Staustufe 36	91301	Forchheim		www.tierheim-forchheim.de/	49.739	11.052
+Tierheim Unternesselbach	Unternesselbach 64	91413	Neustadt an der Aisch	09164 317	tierheim-nea.de	49.578	10.51
+Tierheim Ansbach	Haldenweg 8	91522	Ansbach	0981 62170	tierheim-ansbach.de/	49.304	10.554
+Tierheim Rothenburg		91616	Neusitz	09861 2312	www.tierheim-rothenburg-neusitz.de/	49.376	10.214
+Tierheim Gunzenhausen	Ansbacher Straße 13a	91710	Gunzenhausen	09831 88910	www.tierheim-gunzenhausen.de/	49.123	10.75
+Tierheim Amberg	Tierheimstraße 1	92289	Ursensollen	09621 82600		49.423	11.81
+Tierheim Neumarkt	Lange Gasse 20	92318	Neumarkt in der Oberpfalz		www.tierheim-neumarkt.de/	49.267	11.446
+Tierschutzverein Schwandorf - Tierheim	Am Sollring 11	92421	Schwandorf			49.312	12.133
+Tierheim Weiden	Schustermooslohe 96	92637	Weiden i.d.OPf.		http://www.tierheim-weiden.de	49.696	12.122
+Tierheim Regensburg	Pettendorfer Straße 10	93059	Regensburg	094185271	tierschutzverein-rgbg.de/	49.031	12.034
+Tierheim Cham	Am Sandhölzl 27	93413	Cham	09971 32155	tierheim-cham.jimdofree.com/	49.188	12.676
+Tierheim Passau	Kelberger Weg 13a	94036	Passau		tierheim-passau.de/	48.551	13.424
+Tierheim Königswiese	Königswiese 51	94060	Pocking		tierfreundepocking.de/	48.416	13.351
+Tierheim Buch		94113	Tiefenbach		tierheim-buch.de/	48.621	13.343
+Tierheim Wollaberg	Falkensteiner Straße 21	94118	Jandelsbrunn		tierschutzliga.de/tierheime/tierheim-wollaberg/	48.718	13.666
+Tierheim Regen	Pometsau 2	94209	Regen	09921 2236	tierheim-regen.de/	48.957	13.069
+Tierheim Straubing	Kagerser Hauptstraße 301	94315	Straubing	09429 948822	www.tierheim-straubing.de/	48.903	12.525
+Tierheim Plattling	Breitfeld 2	94447	Plattling	09931 8943430	www.tierschutzverein-deggendorf.de/	48.759	12.902
+Tierheim Hof		95028	Hof	09281 41961	tierheim-hof.de	50.308	11.949
+Tierheim Pfaffengrün	Fletschenreuth 14	95126	Schwarzenbach an der Saale	09284 4050	tierheim-som.de/	50.24	11.905
+Tierheim Kulmbach	Heinersreuth 30	95361	Ködnitz	0922191288	tierheim-kulmbach.de/	50.085	11.505
+Tierheim Bayreuth	Jakobstraße 120	95447	Bayreuth	0921 62634	www.tierheim-bayreuth.de	49.927	11.554
+Tierheim Wunsiedel-Breitenbrunn	Am Luxbach 40a	95632	Wunsiedel	09232 2299		50.02	11.987
+Tierheim Berganza	Rothofer Weg 30	96049	Bamberg	0951 7009270	http://tierheim-bamberg.de/	49.897	10.839
+Tierheim Lichtenfels		96247	Michelau in Oberfranken	09571 3875	www.tierheim-lichtenfels.de/	50.151	11.094
+Tierheim Kronach		96317	Kronach	09261 20111	tierheim-kronach.de/	50.242	11.362
+Tierheim Coburg	Zur Brandensteinsebene 20	96450	Coburg	09561 30330	www.tierheim-coburg.de/	50.268	10.998
+Tierheim Würzburg	Elferweg 30	97074	Würzburg	0931 84324	www.tierheim-wuerzburg.de/	49.793	9.973
+Tierheim Kitzingen	Kaltensondheimer Straße 52	97318	Biebelried			49.736	10.133
+Tierschutzinitiative Haßberge	Zeller Straße 1	97478	Knetzgau		www.tierheim-hassberge.de/	49.977	10.558
+Tierheim Schwebheim	Alfred-Gärtner-Platz 3	97525	Schwebheim	09723 7770	tierheim-schwebheim.de/	49.981	10.251
+Wally-Bangert-Tierheim Lohr am Main	Pfingstgrundstraße	97816	Lohr am Main	093529690	tierschutzverein-msp.de	50.015	9.583
+Tierheim Bad Mergentheim	Schüpferloch	97980	Bad Mergentheim	0793144960	tierschutzverein-mergentheim.de/	49.494	9.749
+Tierheim am Wald	Wiedersbacher Straße 44	98646	Hildburghausen		www.tsv-suedthueringen.de/	50.435	10.752
+Tierheim Ilmenau	Ziolkowskistraße 4	98693	Ilmenau	03677 671157	www.tierheim-ilmenau.de	50.693	10.929
+Tierheim Erfurt - am Lutherstein	Stotternheimer Chaussee 52	99095	Erfurt	0361 5644400	www.tierheimverein-erfurt.de/	51.047	11.07
+Tierzentrum am Erfurter Kreuz	An den Pappeln 1	99310	Arnstadt		www.tierzentrum-erfurterkreuz.de/	50.85	10.963
+Tierheim Weimar	Berkaer Straße 16	99425	Weimar	03643 850705	stadt.weimar.de/de/tierheim.html	50.961	11.316
+Tierheim & Tierpension Wächtler	Dorfstraße 6	99448	Kranichfeld	036450 39390	wolfsranch.info/	50.836	11.174
+Tierheim am Wasserweg	Wasserweg 9	99610	Sömmerda	03634 61 0628	http://www.tierschutzverein-soemmerda.info/	51.151	11.113
+Tierzentrum Sömmerda	Weißenburg 7	99610	Sömmerda	03634 611092	www.tierheim-soemmerda.de/	51.177	11.102
+Tierheim Nordhausen	An der Alten Schäferei 1	99734	Nordhausen	03631 900101	www.tierheim-nordhausen.de	51.504	10.757
+Tierheim Arche Noah	Boilstädter Straße 26	99867	Gotha		http://www.tierheim-gotha.net/	50.915	10.695
+Tierheim Mühlhausen	Industriestraße 34	99974	Mühlhausen	0173 4316560		51.222	10.456
