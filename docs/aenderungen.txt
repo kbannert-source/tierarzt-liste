@@ -1,36 +1,55 @@
-Stand 2026-12-30: 6768 Praxen
+Stand 2026-12-31: 6767 Praxen
 
 NEU (8)
-04229 Tierärztliche Praxis für Pferde
-23715 Tierarztpraxis MedicalVet.Life
-49186 Tierarztpraxis Belihart-neufeld - Bad Iburg
-57250 Tierarztpraxis Silke Herling
-66497 Tierarztpraxis Dr. Elisabeth Venzl
-69436 Dr. med. vet. Daniela Schroeder Tierärztin
-91443 Tierarzt Dr. Gerhard Heim
-99427 Tierarztpraxis Drs. Runge And Hille
-
-WEG (4)
-12621 Dr. med. vet. Cornelia Seithe vet
+04107 Dr. Mima Hohmann
 14467 Dr. med. vet. Antje Rahn
+17419 Dr. med. vet. Monika Wenzel Detlef Wenzel
+26931 Tierarztpraxis Klukas
+30163 Vet For Equus Mobile Pferdepraxis & Notdienst für Pferde
+60529 Tierarztpraxis Schwanheim
 61209 Tierarztpraxis Linda Geske
 88079 Dr. med. vet. Heike Meßmer-verbancic
 
-GEÄNDERT (17)
+WEG (9)
+17419 Dr. med. vet. Monika Wenzel Detlef Wenzel
+30826 Tierarztpraxis Anke Janssen
+32756 Tierarztpraxis Dr. Schwesig Detmold
+38274 Dr. Gerhard Schulze
+38346 Kleintierpraxis Axel Hennig In Helmstedt
+52081 Tierarztpraxis Stephanie Grosskortenhaus
+66108 Tierärztliche Praxis Dr. med. vet. Elke Grothues
+86859 Tierärzte Igling
+87787 Dr. med. vet. gisela Sautter
+
+GEÄNDERT (31)
 01665 Tierarztpraxis Beger
-04105 Kleintierpraxis Zimmermann-Kuhn
+10369 Tierarztpraxis
+21614 Dr. Andrea Hehlmann Kleintierpraxis
+22087 Die Hamburger Tierärzte - Florian Grosser
 23617 Kleintierpraxis Stockelsdorf
 23898 Tierarztpraxis Hude Valerie Rother
+24148 Dr. Claudia Cipra vet
 24986 Tierarztpraxis Mittelangeln
-28307 Dr. Christine Menges Tierärztin
-41334 Kleintierpraxis Hennen
-44869 Dr. med. vet. Stefan Schultheis
+25335 Harald Hoffmann Kleintierpraxis
+26384 Kleintierpraxis Dr.Schröder
+27470 Dr. Petra Hille vet
+31535 Groß- und Kleintierpraxis Janssen
+31832 Tierärztin Lucie Nagel
+37154 Andreas Specht veterinarian
+45701 Dr. med. vet. Gabriele Umhöfer
 49809 Tierarzt Dr. Karl-Heinz Wessling
-58452 Tierarztpraxis Judith Schönenstein
-65510 Pferdeklinik Heftrich
-79777 Dr. med. vet. Lioba Hoggenmüller
-83080 Kleintierarztpraxis Vopelius
-85391 Dr. med. vet. Henning von Lützow Tierarzt
-88225 Kleintierpraxis in Baienfurt
+55294 Dr. med. vet. Dietmar Steinmetz
+55481 Dr. med. vet. Lothar Wehner
+56727 Tierklinik Dr. Rainer Schneichel
+61440 Witt Hildegard Tierarztin
+63741 Tierarztpraxis Greite
+65166 Tierarztpraxis Bernd Reis
+71397 Tierklinik Dr. Erath
+82377 Tierärztin Philipp Schreyer
+82467 Tierarztpraxis Werdenfels
+86415 Dr. Jolt Barbul Tierarzt
+86424 Dr. Alexander Steinhart
+87727 Tierklinik Babenhausen Vasić
+92637 Feneis Edeltraud Dr med vet tierarztin
 93182 Kleintierpraxis Dr. Judith Spitzer - mobile Tierärztin
-99444 Tierarztpraxis Felton
+99817 Tierarztpraxis Dr. Feest

@@ -1,20 +1,21 @@
 Lade https://download.geofabrik.de/europe/germany-latest.osm.pbf
 Auszug: 4685 MB
-OpenStreetMap: 5446 Stand 2026-12-28
+OpenStreetMap: 5444 Stand 2026-12-30
 Overture: release/2026-12-16.0/
 Overture: 17090
-Homepages: 8173 {'L': 7368, 'D': 482, 'H': 323}
-   4974 + zwei Quellen
-   3401 kein Tierarzt
-   1628 + offen mit Homepage
-   1481 nicht bestaetigt
+Homepages: 8173 {'L': 7380, 'D': 487, 'H': 306}
+   4969 + zwei Quellen
+   3402 kein Tierarzt
+   1633 + offen mit Homepage
+   1477 nicht bestaetigt
    773 geschlossen
    349 ohne Nummer und Homepage
-   249 Homepage gibt es nicht mehr
+   252 Homepage gibt es nicht mehr
    127 + OSM frisch
    42 + OSM mit Homepage
    24 Nummer gibt es so nicht
+   13 Homepage beim Versicherer weggelassen
    3 doppelt
    0 auf Wunsch entfernt
-6768 Praxen, mit Nummer 6715 mit Homepage 6206 mit Zeiten 2378 Nummer ohne Vorwahl-Trennung 2
-Fertig: 6768 Praxen, 8 neu, 4 weg, 17 geaendert, 658 KB
+6767 Praxen, mit Nummer 6713 mit Homepage 6193 mit Zeiten 2377 Nummer ohne Vorwahl-Trennung 0
+Fertig: 6767 Praxen, 8 neu, 9 weg, 31 geaendert, 657 KB
