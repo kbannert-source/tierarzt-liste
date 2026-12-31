@@ -3,6 +3,9 @@ import json,collections,re,sys,os
 import praxen as X
 from waehlen import *
 import phonenumbers as PN
+# Keine Homepage, die zu einem Versicherer oder Vergleichsportal fuehrt (Kurt, 31.12.2026: "was zur Agila fuehrt, fliegt raus").
+# Die Praxis bleibt, nur der Link faellt weg. Gleiche Liste in der App (PXW in lotte/einbau44.py).
+FREMD=re.compile(r'^(?:https?://)?(?:[^/]*\.)?(?:agila|uelzener|petplan|hansemerkur|allianz|helvetia|barmenia|ergo|gothaer|figopet|dalma|lassie|petprotect|santevet|getsafe|check24|verivox)\.[a-z.]{2,}(?:[/:?#]|$)|^(?:https?://)?[^/]*versicher',re.I)
 def schoen(t):
     """Vorwahl abtrennen und pruefen, ob es so eine Nummer in Deutschland ueberhaupt gibt"""
     try:n=PN.parse(t,'DE')
@@ -43,6 +46,7 @@ def baue(ERG,laut=1):
         if wd:
             w=next((X.seite(*[re.sub(r'^h:','http://',y) if y.startswith('h:') else y for y in x['wr'] if y]) for x in g if x['w']==wd),'') or wd
             if ERG.get(wd,'')[:1]=='L' or ERG.get('www.'+wd,'')[:1]=='L':w=re.sub(r'^http://','',w)
+        if w and FREMD.search(w.strip()):w='';C['Homepage beim Versicherer weggelassen']+=1
         oh=next((x['oh'] for x in osm if x['oh']),'');n=titel(best['n'],best['b'])
         gr='g' if X.GROSS.search(n) and not X.KLEIN.search(n) else ''
         ort=(o['o'] if o else '') or best['o'];p=pl['p'];ON=X.ON.get(p,'')
@@ -52,6 +56,9 @@ def baue(ERG,laut=1):
         k=x['t'].replace(' ','') or x['w'];y=B.get(k)
         if y and X.km(x['a'],x['l'],y['a'],y['l'])<6:C['doppelt']+=1;continue
         B[k if not y else k+str(len(B))]=x
+    for x in B.values(): # Nummer ohne Vorwahl ist keine
+        if x['t'] and x['t'][0]!='0':x['t']=''
+    B={k:x for k,x in B.items() if x['t'] or x['w']}
     Z=sorted(B.values(),key=lambda x:(x['p'],x['n']))
     # sperre.txt: Praxen, die nicht in der Liste stehen wollen (eine Nummer oder Internetadresse je Zeile)
     f=os.path.join(os.path.dirname(os.path.abspath(__file__)),'sperre.txt')
